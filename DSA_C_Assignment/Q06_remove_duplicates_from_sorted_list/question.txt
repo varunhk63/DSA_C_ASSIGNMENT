@@ -1,0 +1,5 @@
+Question 6: Remove Duplicates from Sorted List
+
+Given a sorted linked list, delete duplicates so each value appears only once.
+
+Source: uploaded Data Structures programs.pdf, question sequence 6.

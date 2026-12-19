@@ -1,0 +1,3 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main(void){int n;long long limit;if(scanf("%d",&n)!=1)return 0;long long*a=malloc(n*sizeof(long long));int*mx=malloc(n*sizeof(int)),*mn=malloc(n*sizeof(int));for(int i=0;i<n;i++)scanf("%lld",&a[i]);scanf("%lld",&limit);int mh=0,mt=0,nh=0,nt=0,left=0,best=0;for(int right=0;right<n;right++){while(mh<mt&&a[mx[mt-1]]<a[right])mt--;mx[mt++]=right;while(nh<nt&&a[mn[nt-1]]>a[right])nt--;mn[nt++]=right;while(a[mx[mh]]-a[mn[nh]]>limit){if(mx[mh]==left)mh++;if(mn[nh]==left)nh++;left++;}int len=right-left+1;if(len>best)best=len;}printf("%d\n",best);free(a);free(mx);free(mn);return 0;}

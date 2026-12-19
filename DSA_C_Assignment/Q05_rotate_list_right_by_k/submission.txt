@@ -1,0 +1,20 @@
+SUBMISSION: Rotate List Right by K
+
+Student name: ____________________
+Register number: ____________________
+Course / Section: ____________________
+Date: ____________________
+
+Problem: Rotate List Right by K
+
+Algorithm / data structure: Linked List
+
+Sample input is provided in input.txt. The corresponding locally generated output is in output.txt.
+
+Compile:
+gcc -std=c11 -Wall -Wextra program.c -o program
+
+Run:
+./program < input.txt
+
+Before submitting, replace the student details, test the program with the instructor's required cases, and confirm the required output formatting.

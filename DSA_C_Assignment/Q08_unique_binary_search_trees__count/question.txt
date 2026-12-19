@@ -1,0 +1,5 @@
+Question 8: Unique Binary Search Trees - Count
+
+Given n, return the number of structurally unique binary search trees containing values 1 through n.
+
+Source: uploaded Data Structures programs.pdf, question sequence 8.

@@ -1,0 +1,5 @@
+Question 14: Sliding Window Maximum
+
+Given an integer array and window size k, return the maximum value in each sliding window.
+
+Source: uploaded Data Structures programs.pdf, question sequence 14.

@@ -1,0 +1,5 @@
+Question 1: Valid Parentheses
+
+Given a string containing only (), [] and {}, determine whether the brackets are valid. Every opening bracket must be closed by the same type in the correct order.
+
+Source: uploaded Data Structures programs.pdf, question sequence 1.

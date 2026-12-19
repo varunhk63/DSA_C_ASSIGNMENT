@@ -1,0 +1,5 @@
+Question 11: Same Tree
+
+Given roots of two binary trees p and q, determine whether the trees are structurally identical and have equal node values.
+
+Source: uploaded Data Structures programs.pdf, question sequence 11.

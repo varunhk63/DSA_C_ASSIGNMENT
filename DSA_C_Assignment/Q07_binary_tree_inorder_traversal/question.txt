@@ -1,0 +1,5 @@
+Question 7: Binary Tree Inorder Traversal
+
+Given the root of a binary tree, return the inorder traversal of its node values.
+
+Source: uploaded Data Structures programs.pdf, question sequence 7.

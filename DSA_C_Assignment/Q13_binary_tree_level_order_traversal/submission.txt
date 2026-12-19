@@ -1,0 +1,20 @@
+SUBMISSION: Binary Tree Level Order Traversal
+
+Student name: ____________________
+Register number: ____________________
+Course / Section: ____________________
+Date: ____________________
+
+Problem: Binary Tree Level Order Traversal
+
+Algorithm / data structure: Binary Tree / Queue
+
+Sample input is provided in input.txt. The corresponding locally generated output is in output.txt.
+
+Compile:
+gcc -std=c11 -Wall -Wextra program.c -o program
+
+Run:
+./program < input.txt
+
+Before submitting, replace the student details, test the program with the instructor's required cases, and confirm the required output formatting.

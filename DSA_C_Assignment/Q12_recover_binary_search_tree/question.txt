@@ -1,0 +1,5 @@
+Question 12: Recover Binary Search Tree
+
+A BST has exactly two node values swapped by mistake. Recover the tree without changing its structure.
+
+Source: uploaded Data Structures programs.pdf, question sequence 12.

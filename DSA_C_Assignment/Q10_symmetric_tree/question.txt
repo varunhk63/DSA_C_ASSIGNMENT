@@ -1,0 +1,5 @@
+Question 10: Symmetric Tree
+
+Given the root of a binary tree, determine whether it is symmetric around its center.
+
+Source: uploaded Data Structures programs.pdf, question sequence 10.
